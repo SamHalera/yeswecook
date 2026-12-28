@@ -1,6 +1,5 @@
 "use client"
-import { motion, AnimatePresence } from 'motion/react';
-import React, { SetStateAction, useState } from 'react';
+import { motion } from 'motion/react';
 import { RecipeIngredient } from "@/types/recipe";
 import { Utensils } from 'lucide-react';
 import { unityLabels } from '@/assets/recipes/recipes';
