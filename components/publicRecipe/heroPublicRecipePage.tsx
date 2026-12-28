@@ -79,9 +79,11 @@ export const HeroPublicRecipePage = ({ isSaved, setIsSaved, recipe }: { isSaved:
                 transition={{ duration: 1.2, ease: "easeOut" }}
                 className="lg:col-span-5 h-[500px] lg:h-[750px] w-full"
             >
-                <img
-                    src={recipe.cover?.source}
-                    alt="Roasted Lamb"
+                <Image
+                    width={500}
+                    height={750}
+                    src={recipe.cover?.source ?? ""}
+                    alt={recipe.name}
                     className="w-full h-full object-cover rounded-2xl editorial-shadow"
                     referrerPolicy="no-referrer"
                 />
